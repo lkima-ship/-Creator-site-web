@@ -11,6 +11,10 @@ menuToggle.addEventListener('click', () => {
 
 </script>
 ====================== */
+body.menu-open{
+    overflow:hidden;
+}
+
 body {
   margin: 0;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
